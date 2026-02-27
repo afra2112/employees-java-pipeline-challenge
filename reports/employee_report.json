@@ -1,0 +1,35 @@
+{
+  "generatedAt" : "2026-02-26T16:56:59.557117500",
+  "summary" : {
+    "totalEmployees" : 24,
+    "invalidCount" : 0,
+    "validCount" : 24
+  },
+  "employeesByDepartment" : {
+    "Finance" : 4,
+    "HR" : 4,
+    "Marketing" : 4,
+    "Engineering" : 3,
+    "Sales" : 3,
+    "Legal" : 3,
+    "Operations" : 3
+  },
+  "employeesByAgeGroup" : {
+    "50+" : 9,
+    "30-39" : 6,
+    "40-49" : 3,
+    "Under 30" : 6
+  },
+  "averageSalaryByDepartment" : {
+    "Engineering" : 265333.33,
+    "Sales" : 253706.67,
+    "Finance" : 170300.0,
+    "Legal" : 212233.33,
+    "HR" : 250050.0,
+    "Operations" : 353366.67,
+    "Marketing" : 427362.5
+  },
+  "anomalies" : [ "Employee 'Tatyana Fitzpatrick' (id=15) is 19 years old with salary $385750 — unusual for the age", "Employee 'Paul Byrd' (id=17) has an extremely high salary: $725000 — please verify", "Employee 'Yuri Berry' (id=22) has an extremely high salary: $675000 — please verify" ],
+  "recommendations" : [ "Data quality looks good — no significant patterns detected" ],
+  "validationResults" : [ ]
+}

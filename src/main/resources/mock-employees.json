@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": "1",
+      "employee_name": "Maria Rodriguez",
+      "employee_salary": "80000",
+      "employee_age": "32",
+      "profile_image": ""
+    },
+    {
+      "id": "2",
+      "employee_name": "Juan Gonzales",
+      "employee_salary": "120000",
+      "employee_age": "45",
+      "profile_image": ""
+    }
+  ]
+}
